@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 1.8.3
+  version: "1.9.0"
 
 recipe:
   name: h5netcdf
@@ -9,10 +9,10 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/h/h5netcdf/h5netcdf-${{ version }}.tar.gz
-  sha256: 95b5d1972894a28f3237aa6497fd34d365610c22880803c2640b0b49dcae85da
+  sha256: 75c1a74d790867d5c55fcde806cd561fbc5cdb2b5e6b620d628cd5162bd19fbe
 
 build:
-  number: 1
+  number: 0
   noarch: python
 
 outputs:
